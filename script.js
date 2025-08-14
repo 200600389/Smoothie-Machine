@@ -45,3 +45,6 @@ document.querySelectorAll("input[name='extras']:checked").forEach(el => {
   totalPrice += parseFloat(el.dataset.price);
 });
 const notes = document.getElementById("notes").value;
+const smoothie = new Smoothie(name, size, base, ingredients, extras, notes, totalPrice);
+
+document.getElementById("output").innerHTML = smoothie.getDescription();
