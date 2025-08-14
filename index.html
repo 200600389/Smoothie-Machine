@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smoothie Machine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1> Smoothie Machine </h1>
+    <form id="orderForm">
+      <!-- Customer Name -->
+      <label for="customerName">Your Name:</label>
+      <input type="text" id="customerName" placeholder="Enter your name">
+
+      <!-- Size Selection -->
+      <p>Choose Size:</p>
+      <label><input type="radio" name="size" value="Small" data-price="3" required> Small ($3)</label>
+      <label><input type="radio" name="size" value="Medium" data-price="4"> Medium ($4)</label>
+      <label><input type="radio" name="size" value="Large" data-price="5"> Large ($5)</label>
+
+      <!-- Base Liquid -->
+      <label for="base">Choose Base:</label>
+      <select id="base" required>
+        <option value="Milk" data-price="1">Milk (+$1)</option>
+        <option value="Almond Milk" data-price="1.5">Almond Milk (+$1.5)</option>
+        <option value="Coconut Water" data-price="1.2">Coconut Water (+$1.2)</option>
+      </select>
+
+      <!-- Ingredients -->
+      <p>Choose Ingredients ($0.50 each):</p>
+      <label><input type="checkbox" name="ingredients" value="Strawberry" data-price="0.5"> Strawberry</label>
+      <label><input type="checkbox" name="ingredients" value="Banana" data-price="0.5"> Banana</label>
+      <label><input type="checkbox" name="ingredients" value="Mango" data-price="0.5"> Mango</label>
+      <label><input type="checkbox" name="ingredients" value="Blueberry" data-price="0.5"> Blueberry</label>
+      <label><input type="checkbox" name="ingredients" value="Spinach" data-price="0.5"> Spinach</label>
+
+      <!-- Extras -->
+      <p>Choose Extras:</p>
+      <label><input type="checkbox" name="extras" value="Protein Powder" data-price="1"> Protein Powder (+$1)</label>
+      <label><input type="checkbox" name="extras" value="Honey" data-price="0.7"> Honey (+$0.7)</label>
+      <label><input type="checkbox" name="extras" value="Chia Seeds" data-price="0.8"> Chia Seeds (+$0.8)</label>
+
+      <!-- Special Notes -->
+      <label for="notes">Special Instructions:</label>
+      <textarea id="notes" placeholder="Any special requests?"></textarea>
+
+      <!-- Submit Button -->
+      <button type="submit">Order Smoothie</button>
+    </form>
+
+    <!-- Output -->
+    <div id="output"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
